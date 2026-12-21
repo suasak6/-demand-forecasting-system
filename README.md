@@ -69,6 +69,25 @@ The local Streamlit application includes:
 - **Product Analysis:** store and product rankings, expected year-over-year growth, demand growth heatmaps, ABC-XYZ classification.
 - **Model Performance:** evaluation metrics and comparisons of the tested models.
 
+
+
+### Dashboard Screenshots
+
+#### Overview
+![Dashboard Overview](screenshots/overview.png)
+
+#### Forecast Uncertainty
+![Prediction Interval](screenshots/prediction_interval.png)
+
+#### Demand Planning
+![Demand Planning](screenshots/demand_planning.png)
+
+#### Product Analysis
+![Product Analysis](screenshots/product_analysis.png)
+
+#### Model Performance
+![Model Performance](screenshots/model_performance.png)
+
 ## Project structure
 
 ```text
