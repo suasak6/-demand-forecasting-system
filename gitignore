@@ -1,0 +1,35 @@
+# Local tools and IDE settings
+/.agents/
+/.venv/
+/venv/
+/.vscode/
+tempCodeRunnerFile.py
+.DS_Store
+
+# Python and Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local secrets (keep .streamlit/config.toml)
+.env
+.env.*
+!.env.example
+/.streamlit/secrets.toml
+
+# Original Kaggle data (local only)
+/train.csv
+/test.csv
+/sample_submission.csv
+/data/
+
+# Trained models and generated forecast / analysis results
+/models/
+/results/
+*.joblib
+*.pkl
+*.pickle
+
+# Editor backups
+*~

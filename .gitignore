@@ -1,0 +1,28 @@
+# Local environment
+.venv/
+.agents/
+.vscode/
+.DS_Store
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+tempCodeRunnerFile.py
+
+# Dataset
+train.csv
+test.csv
+sample_submission.csv
+data/
+
+# Models and generated results
+models/
+results/
+*.joblib
+*.pkl
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
